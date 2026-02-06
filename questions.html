@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+padding: 20px;
+color: #333;
+}
+h1 {
+text-align: center;
+color: #b0005b;
+}
+.question {
+margin-bottom: 20px;
+}
+textarea {
+width: 100%;
+height: 80px;
+border-radius: 8px;
+border: 1px solid #ccc;
+padding: 10px;
+font-size: 14px;
+}
+label {
+display: block;
+margin: 5px 0;
+}
+button {
+width: 100%;
+padding: 15px;
+background: #b0005b;
+color: white;
+font-size: 18px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+}
+button:hover {
+background: #8a0047;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Heyy Chota Don❣️🐥</h1>
+
+<form>
+
+<div class="question">
+<p>1. First impression of me 💕?</p>
+<textarea id="q1"></textarea>
+</div>
+
+<div class="question">
+<p>2. What's the most attractive quality you find in me 😶?</p>
+<textarea id="q2"></textarea>
+</div>
+
+<div class="question">
+<p>3. What makes you feel loved ❤?</p>
+<textarea id="q3"></textarea>
+</div>
+
+<div class="question">
+<p>4. If you could kiss me anywhere right now, where would it be 🫣?</p>
+<textarea id="q4"></textarea>
+</div>
+
+<div class="question">
+<p>5. What's a cute nickname you've thought of for me but never used 🙃?</p>
+<textarea id="q5"></textarea>
+</div>
+
+<div class="question">
+<p>6. A promise you'd make?</p>
+<textarea id="q6"></textarea>
+</div>
+
+<div class="question">
+<p>7. How do you think we handle challenges together?</p>
+<textarea id="q7"></textarea>
+</div>
+
+<div class="question">
+<p>8. Is there something you've learned from being in a relationship with me?</p>
+<textarea id="q8"></textarea>
+</div>
+
+<div class="question">
+<p>9. Something new about me you've noticed and secretly love?</p>
+<label><input type="radio" name="q9" value="My smile"> My smile</label>
+<label><input type="radio" name="q9" value="My patience"> My patience</label>
+<label><input type="radio" name="q9" value="My habits"> My habits</label>
+<label><input type="radio" name="q9" value="My confidence"> My confidence</label>
+<label><input type="radio" name="q9" value="Nothing"> Nothing</label>
+</div>
+
+<div class="question">
+<p>10. What's something about our future together you're curious to see unfold?</p>
+<label><input type="radio" name="q10" value="Our home"> Our home</label>
+<label><input type="radio" name="q10" value="Travel plans"> Travel plans</label>
+<label><input type="radio" name="q10" value="Family life"> Family life</label>
+<label><input type="radio" name="q10" value="Growth together"> Growth together</label>
+</div>
+
+<button type="button" onclick="sendAnswers()">Submit ❤️</button>
+
+</form>
+
+<!-- EMAILJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+emailjs.init("pranavkumarshukla.9.a.9013@gmail.com"); // 
+})();
+
+function sendAnswers() {
+emailjs.send("xfpknzeacxbohkri", "template_d559lw6", {
+q1: document.getElementById("q1").value,
+q2: document.getElementById("q2").value,
+q3: document.getElementById("q3").value,
+q4: document.getElementById("q4").value,
+q5: document.getElementById("q5").value,
+q6: document.getElementById("q6").value,
+q7: document.getElementById("q7").value,
+q8: document.getElementById("q8").value,
+q9: document.querySelector('input[name="q9"]:checked')?.value || "",
+q10: document.querySelector('input[name="q10"]:checked')?.value || ""
+}).then(function() {
+window.location.href = "final.html";
+}, function() {
+alert("Something went wrong 😢");
+});
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

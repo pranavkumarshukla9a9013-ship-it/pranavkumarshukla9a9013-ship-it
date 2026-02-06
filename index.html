@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ujjaini ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+<h1>Hey my babuu Ujjaini 💖</h1>
+
+<p class="text">
+From the moment you came into my life,<br>
+everything became softer, brighter, and more meaningful ✨
+<br><br>
+It's been <b>4 years 8 months</b> of love, fights, care, and endless memories 💕
+</p>
+
+<h2>Will you be my Valentine? 🌹</h2>
+
+<div class="buttons">
+<button class="yes" onclick="goYes()">Yes babuu ❤️</button>
+<button class="no" id="noBtn">No 😢</button>
+</div>
+
+<p id="message"></p>
+</div>
+
+<script>
+function goYes() {
+window.location.href = "questions.html";
+}
+
+// Make NO button run away 😜
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("touchstart", moveButton);
+noBtn.addEventListener("mouseover", moveButton);
+
+function moveButton() {
+const x = Math.random() * (window.innerWidth - 120);
+const y = Math.random() * (window.innerHeight - 120);
+noBtn.style.left = x + "px";
+noBtn.style.top = y + "px";
+noBtn.style.position = "absolute";
+}
+</script>
+
+</body>
+</html>
